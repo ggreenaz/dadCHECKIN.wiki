@@ -17,3 +17,7 @@ For returning users, they do not need to reregister, instead, the user needs to 
 Finally, the user must click the "red button" and put their "phone number" back in to sign out. 
 
 ![departing user screen](http://dad.garlandgreen.com/wp-content/uploads/2023/11/deparing-user-screen.png)
+
+You can also use your own custom stylesheet by adding it to the /path_to_dad/css/ directory and then making a few changes to the code in /path_to_dad/admin/theme.php and /path_to_dad/admin/index.php. The manual configuration is not difficult if you spend a little time banging around. You will be able to add yours.style.css to the site as you need. Once that is done you can pick your style in the Admin Dashboard.
+
+![](http://dad.garlandgreen.com/wp-content/uploads/2023/12/them-select-dad.png)
