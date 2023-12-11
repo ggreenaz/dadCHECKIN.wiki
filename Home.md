@@ -21,3 +21,7 @@ Finally, the user must click the "red button" and put their "phone number" back 
 You can also use your own custom stylesheet by adding it to the /path_to_dad/css/ directory and then making a few changes to the code in /path_to_dad/admin/theme.php and /path_to_dad/admin/index.php. The manual configuration is not difficult if you spend a little time banging around. You will be able to add yours.style.css to the site as you need. Once that is done you can pick your style in the Admin Dashboard.
 
 ![](http://dad.garlandgreen.com/wp-content/uploads/2023/12/them-select-dad.png)
+
+I have added the feature to have historical records of your visit.
+
+![](http://dad.garlandgreen.com/wp-content/uploads/2023/12/Screenshot-2023-12-11-at-5.36.02-PM.png)
