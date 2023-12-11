@@ -24,4 +24,4 @@ You can also use your own custom stylesheet by adding it to the /path_to_dad/css
 
 I have added the feature to have historical records of your visit.
 
-![](http://dad.garlandgreen.com/wp-content/uploads/2023/12/Screenshot-2023-12-11-at-5.36.02-PM.png)
+![](http://dad.garlandgreen.com/wp-content/uploads/2023/12/Screenshot-2023-12-11-at-5.38.05-PM.png)
